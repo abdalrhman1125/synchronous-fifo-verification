@@ -1,0 +1,9 @@
+fifo_if.sv
+shared_pkg.sv
+FIFO.sv
+fifo_trans.sv
+fifo_cov.sv
+fifo_scoreboard.sv
+monitor.sv
+fifo_tb.sv
+fifo_top.sv
