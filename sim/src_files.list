@@ -1,0 +1,9 @@
+../tb/fifo_if.sv
+../tb/shared_pkg.sv
+../rtl/FIFO.sv
+../tb/fifo_trans.sv
+../tb/fifo_cov.sv
+../tb/fifo_scoreboard.sv
+../tb/monitor.sv
+../tb/fifo_tb.sv
+../tb/fifo_top.sv
